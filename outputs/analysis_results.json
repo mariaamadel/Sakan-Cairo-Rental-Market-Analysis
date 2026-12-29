@@ -1,0 +1,640 @@
+{
+  "raw_rows": 2000,
+  "duplicates_removed": 60,
+  "final_rows": 1756,
+  "districts_in_clean_data": 26,
+  "median_rent_clean": 22500.0,
+  "mean_rent_clean": 24750.284738041002,
+  "median_rent_raw": 22000.0,
+  "mean_rent_raw": 28600.2515,
+  "median_ppsm": 156.5795315795316,
+  "top_rent_district": "Zamalek",
+  "top_rent_value": 45000.0,
+  "lowest_rent_district": "Helwan",
+  "lowest_rent_value": 7250.0,
+  "top_ppsm_district": "Zamalek",
+  "top_ppsm_value": 280.2,
+  "bottom_ppsm_district": "El Marg",
+  "bottom_ppsm_value": 45.9,
+  "fastest_district": "Rehab City",
+  "fastest_avg_mom": 11.13,
+  "fastest_total_change": 138.89,
+  "slowest_district": "Agouza",
+  "slowest_avg_mom": -1.89,
+  "corr_rent_size": 0.5690954186204711,
+  "corr_rent_rooms": 0.5221671714588092,
+  "corr_ppsm_income": 0.7962768397109443,
+  "furnished_premium_pct": 34.14634146341464,
+  "semi_premium_pct": 12.195121951219523,
+  "small_unit_ppsm": 157.6,
+  "large_unit_ppsm": 179.3,
+  "metro_ppsm": 151.1627906976744,
+  "non_metro_ppsm": 162.16216216216216,
+  "outliers_rent": 29,
+  "outliers_size": 89,
+  "phantom_one_egp": 8,
+  "phantom_million": 4,
+  "district_table": [
+    {
+      "district": "Zamalek",
+      "listings": 61,
+      "median_rent": 45000.0,
+      "mean_rent": 46704.9,
+      "median_ppsm": 280.2,
+      "median_size": 156.0,
+      "income_index": 92.5,
+      "density": 21500,
+      "metro": true
+    },
+    {
+      "district": "New Cairo",
+      "listings": 190,
+      "median_rent": 35750.0,
+      "mean_rent": 35900.0,
+      "median_ppsm": 220.0,
+      "median_size": 156.0,
+      "income_index": 88.2,
+      "density": 2800,
+      "metro": false
+    },
+    {
+      "district": "Maadi",
+      "listings": 143,
+      "median_rent": 35000.0,
+      "mean_rent": 35255.2,
+      "median_ppsm": 219.0,
+      "median_size": 159.0,
+      "income_index": 85.0,
+      "density": 15300,
+      "metro": true
+    },
+    {
+      "district": "Sheikh Zayed",
+      "listings": 139,
+      "median_rent": 31000.0,
+      "mean_rent": 32521.6,
+      "median_ppsm": 206.5,
+      "median_size": 152.0,
+      "income_index": 89.5,
+      "density": 2400,
+      "metro": false
+    },
+    {
+      "district": "Mohandeseen",
+      "listings": 105,
+      "median_rent": 26000.0,
+      "mean_rent": 27300.0,
+      "median_ppsm": 173.2,
+      "median_size": 153.0,
+      "income_index": 80.7,
+      "density": 45000,
+      "metro": true
+    },
+    {
+      "district": "Dokki",
+      "listings": 71,
+      "median_rent": 25000.0,
+      "mean_rent": 27119.7,
+      "median_ppsm": 169.0,
+      "median_size": 159.0,
+      "income_index": 75.3,
+      "density": 42000,
+      "metro": true
+    },
+    {
+      "district": "Rehab City",
+      "listings": 65,
+      "median_rent": 26500.0,
+      "mean_rent": 27730.8,
+      "median_ppsm": 167.7,
+      "median_size": 163.0,
+      "income_index": 86.9,
+      "density": 3500,
+      "metro": false
+    },
+    {
+      "district": "Heliopolis",
+      "listings": 118,
+      "median_rent": 25000.0,
+      "mean_rent": 25682.2,
+      "median_ppsm": 161.7,
+      "median_size": 148.0,
+      "income_index": 82.1,
+      "density": 19500,
+      "metro": true
+    },
+    {
+      "district": "Madinaty",
+      "listings": 61,
+      "median_rent": 24000.0,
+      "mean_rent": 24409.8,
+      "median_ppsm": 152.1,
+      "median_size": 151.0,
+      "income_index": 87.4,
+      "density": 2100,
+      "metro": false
+    },
+    {
+      "district": "Agouza",
+      "listings": 51,
+      "median_rent": 23500.0,
+      "mean_rent": 24549.0,
+      "median_ppsm": 148.1,
+      "median_size": 161.0,
+      "income_index": 72.8,
+      "density": 38000,
+      "metro": true
+    },
+    {
+      "district": "Nasr City",
+      "listings": 169,
+      "median_rent": 18500.0,
+      "mean_rent": 20230.8,
+      "median_ppsm": 133.3,
+      "median_size": 146.0,
+      "income_index": 68.4,
+      "density": 35000,
+      "metro": true
+    },
+    {
+      "district": "Manial",
+      "listings": 35,
+      "median_rent": 18000.0,
+      "mean_rent": 18000.0,
+      "median_ppsm": 127.2,
+      "median_size": 138.0,
+      "income_index": 76.2,
+      "density": 31000,
+      "metro": false
+    },
+    {
+      "district": "Mokattam",
+      "listings": 48,
+      "median_rent": 20500.0,
+      "mean_rent": 20625.0,
+      "median_ppsm": 117.7,
+      "median_size": 161.5,
+      "income_index": 62.3,
+      "density": 12000,
+      "metro": false
+    },
+    {
+      "district": "6th of October",
+      "listings": 149,
+      "median_rent": 18000.0,
+      "mean_rent": 18261.7,
+      "median_ppsm": 116.2,
+      "median_size": 156.0,
+      "income_index": 65.0,
+      "density": 3100,
+      "metro": false
+    },
+    {
+      "district": "Downtown Cairo",
+      "listings": 49,
+      "median_rent": 17000.0,
+      "mean_rent": 16428.6,
+      "median_ppsm": 103.8,
+      "median_size": 163.0,
+      "income_index": 58.2,
+      "density": 55000,
+      "metro": true
+    },
+    {
+      "district": "Shorouk City",
+      "listings": 32,
+      "median_rent": 14500.0,
+      "mean_rent": 15250.0,
+      "median_ppsm": 95.2,
+      "median_size": 142.0,
+      "income_index": 70.5,
+      "density": 2200,
+      "metro": false
+    },
+    {
+      "district": "Haram",
+      "listings": 39,
+      "median_rent": 12000.0,
+      "mean_rent": 12269.2,
+      "median_ppsm": 82.2,
+      "median_size": 146.0,
+      "income_index": 45.1,
+      "density": 85000,
+      "metro": true
+    },
+    {
+      "district": "Giza Square",
+      "listings": 30,
+      "median_rent": 12250.0,
+      "mean_rent": 12166.7,
+      "median_ppsm": 79.3,
+      "median_size": 154.5,
+      "income_index": 48.6,
+      "density": 65000,
+      "metro": true
+    },
+    {
+      "district": "Obour City",
+      "listings": 35,
+      "median_rent": 11500.0,
+      "mean_rent": 11814.3,
+      "median_ppsm": 78.0,
+      "median_size": 155.0,
+      "income_index": 55.8,
+      "density": 2900,
+      "metro": false
+    },
+    {
+      "district": "Sayeda Zeinab",
+      "listings": 16,
+      "median_rent": 10750.0,
+      "mean_rent": 11500.0,
+      "median_ppsm": 74.8,
+      "median_size": 154.0,
+      "income_index": 30.9,
+      "density": 78000,
+      "metro": true
+    },
+    {
+      "district": "Faisal",
+      "listings": 40,
+      "median_rent": 9500.0,
+      "mean_rent": 9900.0,
+      "median_ppsm": 63.7,
+      "median_size": 148.5,
+      "income_index": 35.6,
+      "density": 110000,
+      "metro": true
+    },
+    {
+      "district": "Shoubra",
+      "listings": 49,
+      "median_rent": 8500.0,
+      "mean_rent": 9530.6,
+      "median_ppsm": 59.3,
+      "median_size": 151.0,
+      "income_index": 32.4,
+      "density": 125000,
+      "metro": true
+    },
+    {
+      "district": "Badr City",
+      "listings": 11,
+      "median_rent": 8000.0,
+      "mean_rent": 8136.4,
+      "median_ppsm": 55.2,
+      "median_size": 150.0,
+      "income_index": 42.0,
+      "density": 1800,
+      "metro": false
+    },
+    {
+      "district": "Imbaba",
+      "listings": 14,
+      "median_rent": 9250.0,
+      "mean_rent": 10500.0,
+      "median_ppsm": 51.9,
+      "median_size": 185.5,
+      "income_index": 25.4,
+      "density": 135000,
+      "metro": true
+    },
+    {
+      "district": "Helwan",
+      "listings": 22,
+      "median_rent": 7250.0,
+      "mean_rent": 7340.9,
+      "median_ppsm": 48.8,
+      "median_size": 149.5,
+      "income_index": 28.7,
+      "density": 45000,
+      "metro": true
+    },
+    {
+      "district": "El Marg",
+      "listings": 14,
+      "median_rent": 7500.0,
+      "mean_rent": 7750.0,
+      "median_ppsm": 45.9,
+      "median_size": 155.0,
+      "income_index": 22.1,
+      "density": 95000,
+      "metro": true
+    }
+  ],
+  "furn_table": [
+    {
+      "furnishing": "Furnished",
+      "listings": 567,
+      "median_rent": 27500.0,
+      "q1_rent": 18000,
+      "q3_rent": 37250,
+      "median_ppsm": 182.0,
+      "median_size": 155.0
+    },
+    {
+      "furnishing": "Semi-Furnished",
+      "listings": 250,
+      "median_rent": 23000.0,
+      "q1_rent": 15500,
+      "q3_rent": 31500,
+      "median_ppsm": 157.0,
+      "median_size": 150.0
+    },
+    {
+      "furnishing": "Unfurnished",
+      "listings": 939,
+      "median_rent": 20500.0,
+      "q1_rent": 14000,
+      "q3_rent": 29000,
+      "median_ppsm": 139.0,
+      "median_size": 155.0
+    }
+  ],
+  "band_table": [
+    {
+      "band": "Under 100 sqm",
+      "listings": 164,
+      "median_rent": 13000.0,
+      "median_ppsm": 157.6,
+      "median_rooms": 1.0
+    },
+    {
+      "band": "100 to 149 sqm",
+      "listings": 632,
+      "median_rent": 19000.0,
+      "median_ppsm": 152.6,
+      "median_rooms": 2.0
+    },
+    {
+      "band": "150 to 199 sqm",
+      "listings": 692,
+      "median_rent": 26500.0,
+      "median_ppsm": 156.6,
+      "median_rooms": 3.0
+    },
+    {
+      "band": "200 to 249 sqm",
+      "listings": 237,
+      "median_rent": 35500.0,
+      "median_ppsm": 163.6,
+      "median_rooms": 4.0
+    },
+    {
+      "band": "250 sqm and above",
+      "listings": 31,
+      "median_rent": 46500.0,
+      "median_ppsm": 179.3,
+      "median_rooms": 5.0
+    }
+  ],
+  "momentum": [
+    {
+      "district": "Rehab City",
+      "months_observed": 12,
+      "avg_mom_pct": 11.13,
+      "median_mom_pct": 14.81,
+      "first_rent": 18000.0,
+      "last_rent": 43000.0,
+      "total_change_pct": 138.89
+    },
+    {
+      "district": "Madinaty",
+      "months_observed": 11,
+      "avg_mom_pct": 11.04,
+      "median_mom_pct": 7.48,
+      "first_rent": 14500.0,
+      "last_rent": 26250.0,
+      "total_change_pct": 81.03
+    },
+    {
+      "district": "Faisal",
+      "months_observed": 11,
+      "avg_mom_pct": 4.75,
+      "median_mom_pct": -1.14,
+      "first_rent": 11000.0,
+      "last_rent": 15750.0,
+      "total_change_pct": 43.18
+    },
+    {
+      "district": "Zamalek",
+      "months_observed": 12,
+      "avg_mom_pct": 4.52,
+      "median_mom_pct": 1.18,
+      "first_rent": 44000.0,
+      "last_rent": 63500.0,
+      "total_change_pct": 44.32
+    },
+    {
+      "district": "Dokki",
+      "months_observed": 12,
+      "avg_mom_pct": 3.73,
+      "median_mom_pct": -4.26,
+      "first_rent": 23500.0,
+      "last_rent": 29500.0,
+      "total_change_pct": 25.53
+    },
+    {
+      "district": "Heliopolis",
+      "months_observed": 12,
+      "avg_mom_pct": 3.65,
+      "median_mom_pct": 3.39,
+      "first_rent": 19500.0,
+      "last_rent": 25000.0,
+      "total_change_pct": 28.21
+    },
+    {
+      "district": "Mokattam",
+      "months_observed": 10,
+      "avg_mom_pct": 3.48,
+      "median_mom_pct": 7.14,
+      "first_rent": 15000.0,
+      "last_rent": 16000.0,
+      "total_change_pct": 6.67
+    },
+    {
+      "district": "6th of October",
+      "months_observed": 12,
+      "avg_mom_pct": 3.47,
+      "median_mom_pct": -7.32,
+      "first_rent": 17000.0,
+      "last_rent": 19000.0,
+      "total_change_pct": 11.76
+    },
+    {
+      "district": "Maadi",
+      "months_observed": 12,
+      "avg_mom_pct": 3.33,
+      "median_mom_pct": -0.74,
+      "first_rent": 32500.0,
+      "last_rent": 44500.0,
+      "total_change_pct": 36.92
+    },
+    {
+      "district": "New Cairo",
+      "months_observed": 12,
+      "avg_mom_pct": 3.01,
+      "median_mom_pct": 0.66,
+      "first_rent": 29750.0,
+      "last_rent": 38500.0,
+      "total_change_pct": 29.41
+    },
+    {
+      "district": "Shoubra",
+      "months_observed": 12,
+      "avg_mom_pct": 2.85,
+      "median_mom_pct": -12.96,
+      "first_rent": 10000.0,
+      "last_rent": 7500.0,
+      "total_change_pct": -25.0
+    },
+    {
+      "district": "Mohandeseen",
+      "months_observed": 12,
+      "avg_mom_pct": 2.16,
+      "median_mom_pct": 3.03,
+      "first_rent": 24000.0,
+      "last_rent": 28000.0,
+      "total_change_pct": 16.67
+    },
+    {
+      "district": "Downtown Cairo",
+      "months_observed": 12,
+      "avg_mom_pct": 1.46,
+      "median_mom_pct": 4.11,
+      "first_rent": 20500.0,
+      "last_rent": 16750.0,
+      "total_change_pct": -18.29
+    },
+    {
+      "district": "Sheikh Zayed",
+      "months_observed": 12,
+      "avg_mom_pct": 0.48,
+      "median_mom_pct": 3.23,
+      "first_rent": 28250.0,
+      "last_rent": 28000.0,
+      "total_change_pct": -0.88
+    },
+    {
+      "district": "Nasr City",
+      "months_observed": 12,
+      "avg_mom_pct": -0.39,
+      "median_mom_pct": -1.39,
+      "first_rent": 18000.0,
+      "last_rent": 16250.0,
+      "total_change_pct": -9.72
+    },
+    {
+      "district": "Agouza",
+      "months_observed": 12,
+      "avg_mom_pct": -1.89,
+      "median_mom_pct": 4.44,
+      "first_rent": 27000.0,
+      "last_rent": 18000.0,
+      "total_change_pct": -33.33
+    }
+  ],
+  "integrity": [
+    {
+      "issue": "Rows in the raw scrape",
+      "count": 2000,
+      "pct_of_raw": 100.0
+    },
+    {
+      "issue": "Exact duplicate rows",
+      "count": 60,
+      "pct_of_raw": 3.0
+    },
+    {
+      "issue": "Missing district (filled from nearest district centroid)",
+      "count": 19,
+      "pct_of_raw": 1.0
+    },
+    {
+      "issue": "Missing coordinates (kept, excluded from the map)",
+      "count": 40,
+      "pct_of_raw": 2.0
+    },
+    {
+      "issue": "Missing size (blank or impossible)",
+      "count": 49,
+      "pct_of_raw": 2.4
+    },
+    {
+      "issue": "Missing listing date",
+      "count": 21,
+      "pct_of_raw": 1.0
+    },
+    {
+      "issue": "Rent outside the log IQR fence",
+      "count": 29,
+      "pct_of_raw": 1.5
+    },
+    {
+      "issue": "Size outside the log IQR fence",
+      "count": 89,
+      "pct_of_raw": 4.4
+    },
+    {
+      "issue": "Rows in the final analytical dataset",
+      "count": 1756,
+      "pct_of_raw": 87.8
+    }
+  ],
+  "corr_matrix": [
+    {
+      "index": "rent_egp_num",
+      "rent_egp_num": 1.0,
+      "size_sqm_num": 0.57,
+      "rooms": 0.52,
+      "price_per_sqm": 0.81,
+      "population_density": -0.41,
+      "avg_income_index": 0.65
+    },
+    {
+      "index": "size_sqm_num",
+      "rent_egp_num": 0.57,
+      "size_sqm_num": 1.0,
+      "rooms": 0.91,
+      "price_per_sqm": 0.04,
+      "population_density": -0.0,
+      "avg_income_index": 0.03
+    },
+    {
+      "index": "rooms",
+      "rent_egp_num": 0.52,
+      "size_sqm_num": 0.91,
+      "rooms": 1.0,
+      "price_per_sqm": 0.04,
+      "population_density": -0.01,
+      "avg_income_index": 0.03
+    },
+    {
+      "index": "price_per_sqm",
+      "rent_egp_num": 0.81,
+      "size_sqm_num": 0.04,
+      "rooms": 0.04,
+      "price_per_sqm": 1.0,
+      "population_density": -0.51,
+      "avg_income_index": 0.8
+    },
+    {
+      "index": "population_density",
+      "rent_egp_num": -0.41,
+      "size_sqm_num": -0.0,
+      "rooms": -0.01,
+      "price_per_sqm": -0.51,
+      "population_density": 1.0,
+      "avg_income_index": -0.76
+    },
+    {
+      "index": "avg_income_index",
+      "rent_egp_num": 0.65,
+      "size_sqm_num": 0.03,
+      "rooms": 0.03,
+      "price_per_sqm": 0.8,
+      "population_density": -0.76,
+      "avg_income_index": 1.0
+    }
+  ]
+}
